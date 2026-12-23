@@ -7,7 +7,7 @@ const fieldStyle = { background: 'var(--panel)', border: '1px solid var(--line)'
 
 // ---- Game settings ----
 const TOTAL_TARGETS = 10;       // white points per game (shown one after another)
-const SHOW_MS = 900;           // how long each point stays (milliseconds)
+const SHOW_MS = 600;           // how long each point stays (milliseconds)
 const GAP_MS = 400;             // pause between points
 const POINTS_PER_HIT = 10;      // points for each point you hit
 const ONLY_FACING_CAMERA = true; // true = points appear only on the side you are looking at
